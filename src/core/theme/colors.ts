@@ -1,0 +1,20 @@
+export const colors = {
+  black: '#000000',
+  white: '#FFFFFF',
+  background: '#F5F7FA',
+  cardBackground: '#F5F5F5',
+  mainText: '#000000',
+  secondText: '#999999',
+  gray: '#999999',
+  border: '#E0E0E0',
+  highlightedBackground: '#FFF9C4',
+  success: '#4CAF50',
+  warning: '#FF9800',
+  shadow: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.06,
+    shadowRadius: 3,
+    elevation: 2,
+  },
+};

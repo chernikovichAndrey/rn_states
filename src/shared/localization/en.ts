@@ -1,0 +1,15 @@
+export const string = {
+  filterPlaceholder: 'Filter states',
+  population: 'Population',
+  counties: 'Counties',
+  totalPopulation: 'Total Population',
+  numberOfCounties: 'Number of Counties',
+  populationMatch: 'Population Match',
+  populationsEqual: 'Populations are equal',
+  difference: 'Difference',
+  noStates: 'No states',
+  noSelectedState: 'No selected state',
+  noCounty: 'No county',
+  error: 'Error',
+  ok: 'ok',
+};
